@@ -26,7 +26,7 @@ Las fuentes de INEGI se incorporaron para validar y enriquecer las estimaciones 
 
 El proyecto está dividido en dos notebooks de Google Colab, cada uno con un propósito distinto:
 
-**1. Limpieza y clasificación** (`limpieza_datos_suv_phev_colab.ipynb`)
+**1. Limpieza y clasificación** (`limpieza_datos_suv_phev.ipynb`)
 Parte del archivo crudo de inversión en medios (509k filas, 1,025 valores de marca sin normalizar) y lo convierte en una base analizable:
 - Reconciliación de 1,025 valores de marca contra un catálogo de 69 fabricantes reales, con alias documentados para las marcas chinas capturadas con nombres inconsistentes.
 - Clasificación de motorización (HEV/PHEV/EV) por texto libre, con expresiones regulares delimitadas por palabra completa para evitar falsos positivos.
@@ -62,7 +62,7 @@ Python (pandas, numpy) · Google Colab · matplotlib / seaborn para visualizaci�
 ├── salidas/
 │   ├── tablas_para_presentacion.xlsx     # Una hoja por hallazgo/gráfico
 │   └── figuras/                          # Gráficos exportados en PNG
-└── presentacion_resumen.pptx             # Síntesis ejecutiva del análisis
+└── presentacion_suv_phev.pptx             # Síntesis ejecutiva del análisis
 ```
 
 *Nota: el archivo de inversión en medios (input del notebook 1) no se incluye en este repositorio por tratarse de datos de terceros; el proyecto es reproducible con cualquier base de inversión publicitaria que siga una estructura de columnas equivalente.*
