@@ -57,12 +57,11 @@ Python (pandas, numpy) · Google Colab · matplotlib / seaborn para visualizaci�
 ## Estructura del repositorio
 
 ```
-├── limpieza_datos_suv_phev_colab.ipynb   # Notebook 1: limpieza y clasificación
-├── interpretacion_datos.ipynb            # Notebook 2: análisis e interpretación
-├── salidas/
-│   ├── tablas_para_presentacion.xlsx     # Una hoja por hallazgo/gráfico
-│   └── figuras/                          # Gráficos exportados en PNG
-└── presentacion_suv_phev.pptx             # Síntesis ejecutiva del análisis
+├── limpieza_datos_suv_phev.ipynb                 # Notebook 1: limpieza y clasificación
+├── interpretacion_datos.ipynb                    # Notebook 2: análisis e interpretación
+├── data/
+│   ├── suv_electrificado_limpio_mas_inegi.xlsx   # Base de datos conciliada, más datos abiertos del INEGI
+└── presentacion_suv_phev.pdf                     # Síntesis ejecutiva del análisis
 ```
 
 *Nota: el archivo de inversión en medios (input del notebook 1) no se incluye en este repositorio por tratarse de datos de terceros; el proyecto es reproducible con cualquier base de inversión publicitaria que siga una estructura de columnas equivalente.*
